@@ -21,27 +21,8 @@ Hiện nay, nhiều cơ sở vẫn vận hành thủ công qua sổ sách, Excel
 
 ---
 
-## 👥 2. Danh sách thành viên và phân vai (Roles)
 
-Dự án áp dụng khung làm việc **Agile/Scrum**, phân định rõ vai trò và phối hợp liên chức năng:
-
-| STT | Họ và tên | Vai trò Scrum / Nhóm | Nhiệm vụ chính phụ trách |
-|:---:|---|:---:|---|
-| 1 | **Vũ Thị Thùy Dung** | DT (Developer - Frontend) | Thiết kế giao diện UI/UX mẫu; xây dựng frontend Admin & Khách thuê; tối ưu Responsive (Desktop & Mobile). |
-| 2 | **Nguyễn Đình Đức** | DT (Developer - Backend / DB) | Chủ trì thiết kế CSDL (ERD/Schema); xây dựng phân hệ Căn hộ, Khách thuê, Hợp đồng; phụ trách Class Diagram. |
-| 3 | **Nguyễn Hoàng Long** | DT (Developer - Backend Finance) | Xây dựng phân hệ Điện nước, Tính phí, Hóa đơn tự động, Thanh toán nhiều lần, Theo dõi công nợ & Báo cáo tài chính. |
-| 4 | **Ninh Văn Thành Trung** | DT (Developer - Backend & Security) | Xây dựng Đăng nhập, Xác thực, Phân quyền (RBAC); phân hệ Tiếp nhận & Xử lý Yêu cầu sửa chữa; Sequence Diagram. |
-| 5 | **Nguyễn Đình Ước** | DT (QA / Test Lead) | Chủ trì lập kế hoạch kiểm thử (Test Plan); viết Test Cases; Test tự động & hồi quy; đóng gói bản chạy thử & Hướng dẫn sử dụng. |
-| 6 | **Nguyễn Hải Long** | rAI (Business Analyst) | Khảo sát thực tế; đặc tả yêu cầu chức năng (FR); lập bảng đặc tả Use Case chi tiết phân hệ Căn hộ, Khách thuê, Hợp đồng. |
-| 7 | **Bùi Phương Minh** | rAI (Business Analyst) | Phân tích nghiệp vụ tài chính (điện nước bậc thang, công nợ, hóa đơn); xây dựng Activity Diagram; tạo bộ dữ liệu kiểm thử (Golden dataset). |
-| 8 | **Vũ Thị Thanh** | rAI (Project Coordinator & Doc Lead) | Khảo sát & so sánh hệ thống liên quan; ma trận phân quyền; yêu cầu phi chức năng (NFR); biên tập & chuẩn hóa toàn bộ báo cáo môn học; quản lý nhật ký AI. |
-| 9 | **Nguyễn Tuyết Mai** | rAI (Business Analyst) | Khảo sát quy trình xử lý sự cố sửa chữa; lập Activity Diagram quy trình sửa chữa; kiểm tra và ẩn danh hóa dữ liệu khảo sát thực tế. |
-
-*(Chú thích: **DT** = Development Team / Kỹ thuật phát triển; **rAI** = Phân tích nghiệp vụ, Đảm bảo chất lượng & Chuẩn hóa tài liệu/Báo cáo theo quy chuẩn)*.
-
----
-
-## 🚀 3. Phạm vi tính năng cốt lõi (Core Features)
+## 🚀 2. Phạm vi tính năng cốt lõi (Core Features)
 
 1. **Quản lý tài khoản & Phân quyền (RBAC):**
    - Đăng nhập, đăng xuất, đổi mật khẩu, phân quyền chặt chẽ giữa Quản trị viên/Chủ nhà và Khách thuê.
@@ -61,7 +42,7 @@ Dự án áp dụng khung làm việc **Agile/Scrum**, phân định rõ vai tr�
 
 ---
 
-## 📅 4. Lộ trình phát triển 4 Sprint (8 tuần)
+## 📅 3. Lộ trình phát triển 4 Sprint (8 tuần)
 
 ```
 [Tuần 1 - 2]  Sprint 1: Khảo sát nghiệp vụ, chốt phạm vi, thiết kế Mockup UI, khởi tạo Git & Base Project
@@ -75,7 +56,7 @@ Dự án áp dụng khung làm việc **Agile/Scrum**, phân định rõ vai tr�
 
 ---
 
-## 🛠️ 5. Cấu trúc thư mục dự án
+## 🛠️ 4. Cấu trúc thư mục dự án
 
 ```
 BTL_CNPM/
@@ -100,7 +81,7 @@ BTL_CNPM/
 
 ---
 
-## 💻 6. Hướng dẫn khởi tạo và làm việc nhóm với Git
+## 💻 5. Hướng dẫn khởi tạo và làm việc nhóm với Git
 
 ### Bước 1: Khởi tạo Git repo và đưa lên GitHub
 Repository đã được tạo và đẩy lên GitHub:
